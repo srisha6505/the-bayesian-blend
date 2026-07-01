@@ -1,0 +1,16 @@
+numpy
+pandas
+polars
+pyarrow
+scipy
+scikit-learn
+xgboost
+lightgbm
+catboost
+optuna
+astropy
+lightkurve
+matplotlib
+jupyter
+nbconvert
+ipykernel

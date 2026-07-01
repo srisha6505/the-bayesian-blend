@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+.DS_Store
+data/lc_full/
+*.log
+!data/lc_full/
+!data/lc_full/kepler_3440118.parquet
+.ipynb_checkpoints/
