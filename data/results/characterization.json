@@ -1,0 +1,45 @@
+{
+  "period": {
+    "n": 1883,
+    "recovered_within_2pct_incl_alias": 0.46,
+    "exact_within_2pct": 0.401,
+    "median_frac_err": 0.267,
+    "recovered_within_2pct_among_SDE>=7.1": 0.928,
+    "n_SDE>=7.1": 718
+  },
+  "depth": {
+    "median_frac_err": 0.442,
+    "within_30pct": 0.32,
+    "corr_log": 0.811
+  },
+  "duration": {
+    "median_frac_err": 0.305,
+    "within_30pct": 0.492,
+    "note": "BLS duration grid is coarse (6 values 1-7.2h); refine per-star for finer estimate"
+  },
+  "significance": {
+    "threshold": "7.1 sigma (Kepler/TESS standard)",
+    "by_class": {
+      "planet": {
+        "median_SDE": 5.82,
+        "frac_above_7.1sigma": 0.387,
+        "n": 2178
+      },
+      "eclipsing_binary": {
+        "median_SDE": 13.73,
+        "frac_above_7.1sigma": 0.87,
+        "n": 1595
+      },
+      "false_positive": {
+        "median_SDE": 5.77,
+        "frac_above_7.1sigma": 0.39,
+        "n": 2225
+      },
+      "non_transiting": {
+        "median_SDE": 4.78,
+        "frac_above_7.1sigma": 0.062,
+        "n": 2038
+      }
+    }
+  }
+}

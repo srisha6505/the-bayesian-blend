@@ -1,0 +1,25 @@
+{
+  "tag": "kep_single",
+  "n": 4996,
+  "classes": [
+    "false_positive",
+    "non_transiting",
+    "planet"
+  ],
+  "trials": 19,
+  "params": {
+    "model": "lgb",
+    "n": 400,
+    "lr": 0.01895993890807106,
+    "nl": 157,
+    "ss": 0.8229270208594027,
+    "cs": 0.5010030595332244,
+    "mcs": 38,
+    "rl": 0.033580968577484605
+  },
+  "planet_pr_auc": 0.8464,
+  "planet_roc_auc": 0.9117,
+  "macro_ovr_roc": 0.9036,
+  "macro_f1": 0.776,
+  "planet_vs_fp_roc": 0.9163
+}
